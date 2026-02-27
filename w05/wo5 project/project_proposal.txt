@@ -1,0 +1,38 @@
+program Title
+- Student Gradebook and performance reporter
+
+program Description
+- Teachears and school administrators they mostly need to manage and analyse
+large data of student scores to calculate final grade, track performance trend
+and formulating reports. Manually calcutaing avarages and generating
+printable summries is time consuming and reads to higher errors in calculations.
+The program solve this problem by automote the following:
+  1. it reads raw student data(for csv file containing ID, Name and scores)
+  2. use school grade scale to calculate each student final percentage.
+  3. generating a clear, organised report displaying the final gades
+  and letter grade for every student and calculate class wide statistics
+
+learning Objective
+- files
+- functional programming
+- data processing
+- report generation
+- error handling
+
+Modeles used
+- csv
+- math
+- numpy
+
+Function Name
+- read_scores_data
+- calculate_weighted_score
+- generate_class_report
+- main
+- get_letter_grade
+
+Test Function names
+- test_calculate_weighted_score_perfect()
+- test_calculate_weighted_score_zero()
+- test_calculate_weighted_score_uneven()
+- test_get_letter_grade_boundaries()

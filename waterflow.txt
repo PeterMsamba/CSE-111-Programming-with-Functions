@@ -1,0 +1,21 @@
+Height of water tower (meters): 36.6
+Height of water tank walls (meters): 9.1
+Length of supply pipe from tank to lot (meters): 1524.0
+Number of 90° angles in supply pipe: 3
+Length of pipe from supply to house (meters): 15.2
+Pressure at house: 158.74943949270045
+
+Height of water tower (meters): 5.0
+Height of water tank walls (meters): 23.0
+Length of supply pipe from tank to lot (meters): 5.0
+Number of 90° angles in supply pipe: 2
+Length of pipe from supply to house (meters): 3.0
+Pressure at house: 51.94965472831594
+
+Height of water tower (meters): 3.0
+Height of water tank walls (meters): 23.0
+Length of supply pipe from tank to lot (meters): 4.0
+Number of 90° angles in supply pipe: 43
+Length of pipe from supply to house (meters): 43.0
+Pressure at house: 7.603236398232706
+
